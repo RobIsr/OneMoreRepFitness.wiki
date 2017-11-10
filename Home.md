@@ -9,4 +9,6 @@ Let get this project started!
 
 - I am currently working on cleaning up the code and writing some comments in it to make it easier to follow.
 
-
+- Plese refer to this style guide for commit messages: 
+  
+  http://udacity.github.io/git-styleguide/
